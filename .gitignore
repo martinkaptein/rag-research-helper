@@ -1,0 +1,19 @@
+# Keep reading material, generated data and model weights private.
+*.txt
+!examples/listening.txt
+*.epub
+*.pdf
+*.gguf
+*.gguf.*
+*.log
+*.jsonl
+*.part
+books/
+models/
+.rag-cache/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.bundle
